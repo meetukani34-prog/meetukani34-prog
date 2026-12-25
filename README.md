@@ -4,7 +4,7 @@
 
 ### Data Science Student | AI & Python Developer | Problem Solver  
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=AI+%26+NLP+Enthusiast;Full-Stack+Developer;Python+%7C+Next.js+%7C+React+%7C+C%2B%2B;Building+Real+World+Projects;Always+Learning+New+Tech" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Data+Science+Student;AI+%26+Python+Developer;pandas+%7C+NumPy+%7C+scikit-learn;Preparing+for+GSoC+2027;Building+Real+World+Projects" alt="Typing SVG" />
 
 </div>
 
@@ -24,10 +24,10 @@
 ```yaml
 Name: Meet Ukani
 Role: Data Science Student
-College: Rathinam institute of technology 
+College: Rathinam Institute of Technology, Bangalore
 Specialization: Computer Science and Engineering (Data Science)
-Location: India
-Goal: To build high-performance web applications and explore intelligent AI solutions
+Location: Bangalore, India
+Goal: To build intelligent AI and data solutions for real-world problems
 ```
 
 - 🎓 Currently pursuing **B.E. in Computer Science and Engineering (Data Science), III Semester**
