@@ -147,6 +147,15 @@ Learn skills, build projects, prove your potential — a platform to unlock stud
 
 ---
 
+## 🛡️ [ExamGuard](https://github.com/meetukani34-prog/ExamGuard)
+
+AI-powered exam management and remote proctoring system with webcam monitoring and tab-switch detection.
+
+### Tech Used
+`Next.js` `FastAPI` `Supabase` `Python`
+
+---
+
 # 🎯 Current Focus
 
 - 🌱 Preparing for **Google Summer of Code 2027** — open-source contributions in AI/Data Science
