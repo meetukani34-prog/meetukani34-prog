@@ -46,6 +46,9 @@ Goal: To build high-performance web applications and explore intelligent AI solu
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -146,11 +149,16 @@ Learn skills, build projects, prove your potential — a platform to unlock stud
 
 # 🎯 Current Focus
 
-- Strengthening **Data Structures & Algorithms**
-- Deepening knowledge in **NLP and AI systems**
-- Practicing **backend optimization and architecture**
-- Building **real-world AI and full-stack projects**
-- Improving **GitHub and LinkedIn portfolio**
+- 🌱 Preparing for **Google Summer of Code 2027** — open-source contributions in AI/Data Science
+- 📊 Strengthening **Python, pandas, NumPy and scikit-learn**
+- 🧩 Practicing **Data Structures & Algorithms**
+- 🤖 Building **real-world AI and data projects**
+
+---
+
+# 🏅 Certificates
+
+- 🏆 **Gemini for Bharat Challenge** — Certificate of Participation (Sattva Human / Google for Education)
 
 ---
 
