@@ -108,30 +108,39 @@ Goal: To build high-performance web applications and explore intelligent AI solu
 
 # 💼 Featured Projects
 
-## 🤖 Stitch — AI Resume Analyzer
+## 🌿 [AyurCTMS — Ayurveda Clinical Trial Management System (SIH)](https://github.com/meetukani34-prog/SIH)
 
-An AI-powered platform that analyzes resumes, calculates ATS scores, performs skill-gap analysis, and suggests optimized career paths using NLP techniques.
+A clinical research platform for Ayurveda trials with structured trial workflows and secure data handling.
 
 ### Tech Used
-`Python` `spaCy` `NLTK` `Next.js` `Tailwind CSS` `JavaScript`
+`Next.js` `FastAPI` `Python` `TypeScript` `Supabase`
 
 ---
 
-## 📝 Next-Gen Exam Management Portal
+## 🏥 [Universal Health QR (Sarvam)](https://github.com/meetukani34-prog/Universal-Health-QR)
 
-A secure examination platform with automated question paper ingestion, webcam monitoring, and intelligent tab-switch detection.
-
-### Tech Used
-`Next.js` `Supabase` `Pyodide` `Tailwind CSS` `API Routes`
-
----
-
-## 🏥 Universal Health QR (Sarvam)
-
-A digital health identity framework enabling secure patient record access using encrypted QR systems and OTP authentication.
+A digital health identity system enabling secure patient record access using QR codes and OTP authentication.
 
 ### Tech Used
 `React.js` `Node.js` `Supabase` `Tailwind CSS` `Web Cryptography`
+
+---
+
+## 🧠 [SARVAM-X — Cognitive Intelligence Hub & Security Sentinel](https://github.com/meetukani34-prog/SARVAM-X)
+
+An AI platform combining a personalized learning mirror with a security suite for fake-news classification and code vulnerability analysis.
+
+### Tech Used
+`React` `Flask` `Python` `NLP` `Tailwind CSS`
+
+---
+
+## ⚡ [UnlockED](https://github.com/meetukani34-prog/unlockED)
+
+Learn skills, build projects, prove your potential — a platform to unlock student opportunities.
+
+### Tech Used
+`Next.js` `TypeScript` `Google Gemini` `Supabase` `Tailwind CSS`
 
 ---
 
