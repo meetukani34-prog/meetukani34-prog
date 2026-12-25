@@ -87,11 +87,11 @@ Goal: To build intelligent AI and data solutions for real-world problems
 </p>
 ---
 
-# 📈 Contribution Graph
+# 📈 Contribution Streak
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=meetukani34-prog&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+<img src="https://streak-stats.demolab.com/?user=meetukani34-prog&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -101,7 +101,6 @@ Goal: To build intelligent AI and data solutions for real-world problems
 
 <div align="center">
 
-![GitHub Stars](https://img.shields.io/github/stars/meetukani34-prog?style=for-the-badge&logo=github)
 ![GitHub Followers](https://img.shields.io/github/followers/meetukani34-prog?style=for-the-badge&logo=github)
 ![GitHub Repos](https://img.shields.io/badge/Public%20Repos-Growing-8A2BE2?style=for-the-badge&logo=github)
 
