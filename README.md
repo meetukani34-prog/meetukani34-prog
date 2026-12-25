@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Meet Ukani  
 
-### CSE Student | AI & Full-Stack Developer | Problem Solver  
+### Data Science Student | AI & Python Developer | Problem Solver  
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=AI+%26+NLP+Enthusiast;Full-Stack+Developer;Python+%7C+Next.js+%7C+React+%7C+C%2B%2B;Building+Real+World+Projects;Always+Learning+New+Tech" alt="Typing SVG" />
 
@@ -23,14 +23,14 @@
 
 ```yaml
 Name: Meet Ukani
-Role: CSE Student
+Role: Data Science Student
 College: Rathinam institute of technology 
-Specialization: Computer Science and Engineering
+Specialization: Computer Science and Engineering (Data Science)
 Location: India
 Goal: To build high-performance web applications and explore intelligent AI solutions
 ```
 
-- 🎓 Currently pursuing **B.E. in Computer Science and Engineering**
+- 🎓 Currently pursuing **B.E. in Computer Science and Engineering (Data Science), III Semester**
 - 🤖 Deeply passionate about **Artificial Intelligence and Natural Language Processing**
 - 💻 Building scalable applications using **Python, C, C++, JavaScript, and TypeScript**
 - 📊 Developing modern platforms with **Next.js, React.js, Node.js, and Supabase**
